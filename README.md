@@ -56,13 +56,6 @@ dotnet run -c Release -- samples/access.log
 bin\Release\net8.0\LogAnalyzer.exe samples\access.log
 ```
 
-**Публикация в один исполняемый файл** (не требует установленного .NET на целевой машине):
-
-```bash
-dotnet publish -c Release -r win-x64 --self-contained -p:PublishSingleFile=true -o publish
-# вместо win-x64 можно указать linux-x64 или osx-arm64
-```
-
 Справка: `LogAnalyzer --help`.
 
 ## Пример вывода

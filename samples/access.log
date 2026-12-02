@@ -1,0 +1,16 @@
+GET /index.html 200
+POST /api/login 403
+GET /index.html 200
+GET /about.html 200
+POST /api/login 200
+GET /favicon.ico 404
+PUT /api/users/42 204
+GET /index.html 304
+DELETE /api/users/42 500
+
+GET /index.html
+FETCH /data 200
+GET /api/products 2OO
+GET /api/products 200
+HEAD /index.html 200
+get /about.html 200
